@@ -1,5 +1,3 @@
-# The YAML Summit Wiki
-
 This wiki contains information about the YAML Summit, a multiday meeting of
 people interested in furthering the YAML data language and all of its concerns
 and related projects.
@@ -26,12 +24,22 @@ Topics to be addressed:
 * [[YAML 1.2 Spec]] infrastructure has been worked on and needs to be formally
   put into production. Related web assets like the type repository need to be
   addressed.
+* [[YAML Reference Grammar]] should be created. It should probably be a
+  top-down grammar and each production should point to tests in the suite.
+* [[YAML 1.3 Spec]] could be an annotated 1.3 grammar. It could also be a
+  separate text that refers to the grammar.
 * [[SchemaType]] is a schema language that defines data structure types for
   data that fits the YAML model. It can be used not only to validate data but
   to generate much of the software that processes the data. It uses a syntax
   DSL that is also valid YAML.
+* [[YAML Template Language]] is something that everyone is trying to do with
+  YAML and with little success. We should start talking about an official one.
+* [[YAML Query Language]] could be discussed. We could also talk about a
+  simple adapter to the `jq` language.
 * [[YAML Developers Guide]] is documentation (with pointers to tests) that
   inform a YAML framework developer about what decisions they should make.
+* [[YAML Users Guide]] is probably needed.
+* [[The YAML Book]] does not yet exist. Let's talk about writing one.
 * [[YAML Metrics]] would be useful to see where and how people are using YAML
   in the real world.
 
