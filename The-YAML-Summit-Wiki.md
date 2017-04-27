@@ -18,7 +18,7 @@ Topics to be addressed:
 * [[Yadda]] is the code name for a YAML subset language targeted specifically
   for config files, and not for serialization.
 * [[YAML Websites]] include www.yaml.org, www.yaml.io and also auxillary sites
-  like the Test Matrix and the YAML Wiki.
+  like the [[YAML Test Matrix]] and the YAML Wiki.
 * [[YAML Test Suite]] is becoming the single source of truth for all YAML
   related decisions and concerns.
 * [[YAML 1.2 Spec]] infrastructure has been worked on and needs to be formally
