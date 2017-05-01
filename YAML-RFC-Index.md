@@ -4,3 +4,5 @@ YAML language changes will be written up as RFCs.
 * [[RFC-002]] -- Limit content allowed after the '---' header
 * [[RFC-003]] -- Characters that can appear in anchor
 * [[RFC-004]] -- Block sequence entries must use space after dash
+* [[RFC-005]] -- Remove implicit types for boolean except true and false
+* [[RFC-006]] -- Disallow carriage return as a break
