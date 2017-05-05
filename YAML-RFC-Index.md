@@ -6,3 +6,4 @@ YAML language changes will be written up as RFCs.
 * [[RFC-004]] -- Block sequence entries must use space after dash
 * [[RFC-005]] -- Remove implicit types for boolean except true and false
 * [[RFC-006]] -- Disallow carriage return as a break
+* [[RFC-007]] -- Disallow flow collections as implicit keys
