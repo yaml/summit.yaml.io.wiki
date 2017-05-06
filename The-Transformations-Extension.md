@@ -34,16 +34,19 @@ other features, and which covers a wider range of use cases.
    discussed, if said node is an alias, the node referenced by that alias is
    the node that is talked about. That means that an implementation of this
    extension must implement alias resolution.
- * Some actions defined here need to check YAML nodes for equivalence. This
-   equivalence shall be defined as follows: Two YAML nodes are equivalent if
- ** they have the same type (*scalar*, *mapping* or *sequence*) and
- ** they are structurally equivalent, i.e. for scalars, the contents must
-    match; for sequences, the length must match and all elements with the same
-    index must match; and for mappings, each key must have an equal key in
-    the other mapping and each value must be equal to the value of the same
-    key in the other mapping. This is a recursive definition. Mind that tags
-    and anchors are not taken into account as they are resolved at a later
-    stage of loading.
+ * Some actions defined here need to check YAML nodes for equivalence (using
+   the terms *equal* or *same*). This equivalence shall be defined as follows:
+   Two YAML nodes are equivalent if
+    * they have the same type (*scalar*, *mapping* or *sequence*) and
+    * they are structurally equivalent, i.e. for scalars, the contents must
+      match; for sequences, the length must match and all elements with the same
+      index must match; and for mappings, each key must have an equal key in
+      the other mapping and each value must be equal to the value of the same
+      key in the other mapping.
+
+   This is a recursive definition. Mind that tags and anchors are not taken
+   into account as they are resolved at a later stage of loading; so e.g. two
+   scalar nodes `!!str 42` and `!!int 42` are considered equal.
 
 ## Transformation Actions
 
