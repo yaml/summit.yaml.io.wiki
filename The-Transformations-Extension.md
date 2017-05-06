@@ -46,7 +46,10 @@ other features, and which covers a wider range of use cases.
 
    This is a recursive definition. Mind that tags and anchors are not taken
    into account as they are resolved at a later stage of loading; so e.g. two
-   scalar nodes `!!str 42` and `!!int 42` are considered equal.
+   scalar nodes `!!str 42` and `!!int 42` are considered equal. This is
+   necessary because else, we would not be able to tell whether `42` and
+   `!!int 42` are equal – since implicit tag resolution may resolve the first
+   scalar's implicit tag to `!!int`, but only at a later stage.
 
 ## Transformation Actions
 
