@@ -22,6 +22,8 @@
 * Annotations are general purpose and can be used for a number of loader
   operations made by different groups. Still we want to take care of how they
   affect the model, and where in the stack the proceesing should take place.
+* Felix talks about possibility of a libyaml written in Nim.
+  * Nim compiles to C.
 * We finish off RFCs 1-10.
 * We break for lunch.
 
