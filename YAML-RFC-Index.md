@@ -17,3 +17,4 @@ YAML language changes will be written up as RFCs.
 * Remove wiki properties from folded scalars
 * Anchors always always come before tags (when both)
 * Defined order for indicator options '|2-'
+* Require at least one real space of indentation for block scalars
