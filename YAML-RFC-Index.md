@@ -11,12 +11,11 @@ YAML language changes will be written up as RFCs.
 * [[RFC-009]] -- Allow unresolvable aliases as externally defined variables
 * [[RFC-010]] -- Fixed position of node properties and block scalar indicators
 * [[RFC-011]] -- Indentation of block scalars
+* [[RFC-012]] -- Remove wiki-like syntax from folded block scalars
 
 # New RFC Ideas
 
 * Empty values not allowed as mapping keys
 * Remove Merge Key
-* Remove wiki properties from folded scalars
 * Anchors always always come before tags (when both)
 * Defined order for indicator options '|2-'
-* Require at least one real space of indentation for block scalars
