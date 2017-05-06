@@ -15,10 +15,10 @@ YAML language changes will be written up as RFCs.
 | [[RFC-011]] | Indentation of block scalars
 | [[RFC-012]] | Remove wiki-like syntax from folded block scalars
 | [[RFC-013]] | Disallow mixing implicit and explicit mapping style
+| [[RFC-014]] | Anchors always always come before tags (when both)
 
 # New RFC Ideas
 
 * Empty values not allowed as mapping keys
 * Remove Merge Key
-* Anchors always always come before tags (when both)
 * Defined order for indicator options '|2-'
