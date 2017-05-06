@@ -172,9 +172,16 @@ actual:
 ### `@get`
 
 `@get` must only be used on sequences having exactly two items. The first item
-must be a mapping, the second item may be any node. `@get` searches for a key in
-the first item that equals the second item and returns its value. If the key
-isn't found, this shall lead to an error.
+must be either a sequence or a mapping.
+
+ * If it is a sequence, the second item must be a scalar matching
+   `/(0|[1-9][0-9]*)/`. This item will be parsed as non-negative integer value.
+   `@get` returns the *i*th item of the sequence with *i* being the parsed
+   integer value and the first item having index 1. If there is no *i*th item,
+   this shall lead to an error.
+ * If it is a mapping, the second item may be any node. `@get` searches for a
+   key in the first item that equals the second item and returns its value. If
+   the key isn't found, this shall lead to an error.
 
 Examples:
 
@@ -187,6 +194,18 @@ Examples:
 # result:
 ---
 spam
+```
+
+```yaml
+# input:
+--- @get
+- - foo
+  - [1, 2, 3]
+  - bar
+- 2
+# result:
+---
+[1, 2, 3]
 ```
 
 ### `@for`
