@@ -16,6 +16,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-012]] | Remove wiki-like syntax from folded block scalars
 | [[RFC-013]] | Disallow mixing implicit and explicit mapping style
 | [[RFC-014]] | Anchors always always come before tags (when both)
+| [[RFC-015]] | Empty values not allowed as mapping keys
 
 # New RFC Ideas
 
