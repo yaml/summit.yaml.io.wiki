@@ -20,6 +20,5 @@ YAML language changes will be written up as RFCs.
 
 # New RFC Ideas
 
-* Empty values not allowed as mapping keys
 * Remove Merge Key
 * Defined order for indicator options '|2-'
