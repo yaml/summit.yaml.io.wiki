@@ -72,8 +72,8 @@ Examples:
 
 ```yaml
 # input:
----
-@concat [ Hello, ", ", World! ]
+--- @concat
+[ Hello, ", ", World! ]
 # result:
 ---
 Hello, World!
@@ -81,7 +81,7 @@ Hello, World!
 
 ```yaml
 #input:
---- @c !!intlist
+--- !!intlist @c
 - [1, 2, 3]
 - [4, 5, 6]
 # result:
