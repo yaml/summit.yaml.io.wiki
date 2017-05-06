@@ -7,10 +7,11 @@ YAML language changes will be written up as RFCs.
 * [[RFC-005]] -- Remove implicit types for boolean except true and false
 * [[RFC-006]] -- Disallow carriage return as a break
 * [[RFC-007]] -- Disallow flow collections as implicit keys
+* [[RFC-008]] -- Transformation properties
+* [[RFC-009]] -- Allow unresolvable aliases as externally defined variables
+* [[RFC-010]] -- Fixed position of node properties and block scalar indicators
 
-
-
-# RFC Ideas
+# New RFC Ideas
 
 * Anchors always always come before tags (when both)
 * Defined order for indicator options '|2-'
