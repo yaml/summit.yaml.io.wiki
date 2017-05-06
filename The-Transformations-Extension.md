@@ -10,9 +10,9 @@ allows for certain keys not including the merge key?*).
 
 The specification of the merge tag has not been updated for YAML 1.2, but it is
 supported by some implementations and requested for others that do not support
-it. This extension uses annotations to define a viable alternative whose
-behavior is well-defined for all use cases, which plays well with YAML's other
-features, and which covers a wider range of use cases. 
+it. This extension uses [[annotations|RFC-008]] to define a viable alternative
+whose behavior is well-defined for all use cases, which plays well with YAML's
+other features, and which covers a wider range of use cases. 
 
 ## Definitions
 
