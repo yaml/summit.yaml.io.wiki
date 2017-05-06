@@ -81,8 +81,7 @@ Hello, World!
 
 ```yaml
 #input:
----
-@c !!intlist
+--- @c !!intlist
 - [1, 2, 3]
 - [4, 5, 6]
 # result:
