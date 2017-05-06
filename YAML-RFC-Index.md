@@ -14,6 +14,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-010]] | Fixed position of node properties and block scalar indicators
 | [[RFC-011]] | Indentation of block scalars
 | [[RFC-012]] | Remove wiki-like syntax from folded block scalars
+| [[RFC-013]] | Disallow mixing implicit and explicit mapping style
 
 # New RFC Ideas
 
