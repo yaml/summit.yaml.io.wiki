@@ -13,6 +13,7 @@ YAML language changes will be written up as RFCs.
 
 # New RFC Ideas
 
+* Remove Merge Key
 * Remove wiki properties from folded scalars
 * Anchors always always come before tags (when both)
 * Defined order for indicator options '|2-'
