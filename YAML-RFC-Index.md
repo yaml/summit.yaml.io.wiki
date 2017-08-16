@@ -17,6 +17,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-013]] | Disallow mixing implicit and explicit mapping style
 | [[RFC-014]] | Anchors always always come before tags (when both)
 | [[RFC-015]] | Empty values not allowed as mapping keys
+| [[RFC-016]] | Enforce tag URI scheme for tags
 
 # New RFC Ideas
 
