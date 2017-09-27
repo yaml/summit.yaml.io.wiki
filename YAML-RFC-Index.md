@@ -18,6 +18,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-014]] | Anchors always always come before tags (when both)
 | [[RFC-015]] | Empty values not allowed as mapping keys
 | [[RFC-016]] | Enforce tag URI scheme for tags
+| [[RFC-017]] | Disallow colon at the end of plain scalars
 
 # New RFC Ideas
 
