@@ -23,6 +23,8 @@ YAML language changes will be written up as RFCs.
 | [[RFC-019]] | Remove tag URI expansion
 | [[RFC-020]] | Quote irregular keys
 | [[RFC-021]] | Allow colon/space in block plain scalars
+| [[RFC-022]] | Allow comments in multiline plain scalars
+
 
 # New RFC Ideas
 
