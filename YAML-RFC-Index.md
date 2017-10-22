@@ -19,6 +19,10 @@ YAML language changes will be written up as RFCs.
 | [[RFC-015]] | Empty values not allowed as mapping keys
 | [[RFC-016]] | Enforce tag URI scheme for tags
 | [[RFC-017]] | Disallow colon at the end of plain scalars
+| [[RFC-018]] | Deprecate directives
+| [[RFC-019]] | Remove tag URI expansion
+| [[RFC-020]] | Quote irregular keys
+| [[RFC-021]] | Allow colon/space in block plain scalars
 
 # New RFC Ideas
 
