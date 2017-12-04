@@ -24,7 +24,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-020]] | Quote irregular keys
 | [[RFC-021]] | Allow colon/space in block plain scalars
 | [[RFC-022]] | Allow comments in multiline plain scalars
-
+| [[RFC-023]] | Support double quote interpolation
 
 # New RFC Ideas
 
