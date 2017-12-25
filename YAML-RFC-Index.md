@@ -26,6 +26,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-022]] | Allow comments in multiline plain scalars
 | [[RFC-023]] | Support double quote interpolation
 | [[RFC-024]] | Explicit external variables
+| [[RFC-025]] | Fix Regexp for Floats in JSON Schema
 
 # New RFC Ideas
 
