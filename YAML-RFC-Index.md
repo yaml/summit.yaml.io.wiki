@@ -1,3 +1,5 @@
+This page has been moved to [[https://github.com/yaml/yaml-spec/wiki/YAML-RFC-Index]]
+
 YAML language changes will be written up as RFCs.
 
 | Number      | Description
